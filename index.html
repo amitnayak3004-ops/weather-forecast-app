@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="sunny">
+<body class="sunny">
+
+  <!-- Rain Layer -->
+  <div class="rain"></div>
+
+  <!-- Cloud Layer -->
+  <div class="cloud-layer">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+  </div>
+  <div class="cloud"></div>
+<div class="cloud" style="top:40%; animation-duration:60s;"></div>
+
+  <div class="container">
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <div class="suggestions" id="suggestions"></div>
+  </div>
+
+  <h2 id="cityName">Mumbai</h2>
+  <div class="temp" id="temperature">32°</div>
+  <div class="condition" id="condition">Sunny</div>
+
+  <!-- 3 Day Forecast -->
+  <div class="forecast" id="forecast"></div>
+
+  <button class="refresh-btn" onclick="refreshWeather()">Refresh</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

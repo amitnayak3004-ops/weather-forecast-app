@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="sunny">
+<canvas id="rainCanvas"></canvas>
+<div class="container">
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <div class="suggestions" id="suggestions"></div>
+  </div>
+
+  <h2 id="cityName">Mumbai</h2>
+  <div class="temp" id="temperature">32°</div>
+  <div class="condition" id="condition">Sunny</div>
+
+  <!-- 3 Day Forecast -->
+  <div class="forecast" id="forecast">
+    <div class="forecast-card">
+      Mon<br>30°<br>☀
+    </div>
+    <div class="forecast-card">
+      Tue<br>28°<br>🌧
+    </div>
+    <div class="forecast-card">
+      Wed<br>29°<br>⛅
+    </div>
+  </div>
+
+  <button class="refresh-btn" onclick="refreshWeather()">Refresh</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
